@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "guth": { "type": "http", "url": "https://guthlabs.ai/mcp" }
+  }
+}

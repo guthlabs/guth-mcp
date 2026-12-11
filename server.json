@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.guthlabs/public-mcp",
+  "title": "Guth",
+  "description": "Guth field guides, Commons research papers and datasets, daily AI news, and small utility tools.",
+  "version": "0.5.0",
+  "websiteUrl": "https://guthlabs.ai/docs/tools-and-mcp/",
+  "icons": [
+    { "src": "https://guthlabs.ai/favicon-ink-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
+    { "src": "https://guthlabs.ai/favicon-ink-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://guthlabs.ai/mcp" }
+  ]
+}
