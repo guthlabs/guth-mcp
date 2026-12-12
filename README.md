@@ -46,4 +46,10 @@ See [`examples/notebook-quickstart.md`](examples/notebook-quickstart.md): `initi
 - Docs: https://guthlabs.ai/docs/tools-and-mcp/
 - For agents: https://guthlabs.ai/llms.txt
 
-This repo holds the public server description and examples; the server itself is hosted by Guth Labs.
+## Public interface source
+
+The hosted server uses [describe-tool.mjs](src/describe-tool.mjs) to fill gaps in argument documentation before hashing the tool list. It preserves the schema constraints and existing descriptions. The [public input schemas](src/input-schemas.json) capture the anonymous interface for this release. For current availability, request `tools/list` from the server.
+
+Run `node --test` with Node.js 22 or newer to check the public interface offline. The tests need no account and make no tool calls.
+
+Guth Labs operates the hosted backend separately. This repository contains the public interface code, registry metadata and client examples. It does not include the private service implementation.
