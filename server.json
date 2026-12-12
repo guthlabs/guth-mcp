@@ -3,7 +3,11 @@
   "name": "ai.guthlabs/public-mcp",
   "title": "Guth",
   "description": "Guth field guides, Commons research papers and datasets, daily AI news, and small utility tools.",
-  "version": "0.5.0",
+  "version": "0.6.1",
+  "repository": {
+    "url": "https://github.com/guthlabs/guth-mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://guthlabs.ai/docs/tools-and-mcp/",
   "icons": [
     { "src": "https://guthlabs.ai/favicon-ink-192.png", "mimeType": "image/png", "sizes": ["192x192"] },
